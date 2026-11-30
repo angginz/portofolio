@@ -14,8 +14,40 @@ export interface ProjectItem {
 }
 
 export const experiences: ExperienceItem[] = [
+  
+{
+  period: "Oct 2026 — Present",
+  title: "Quality Assurance Engineer",
+  company: "PT Indocyber Global Teknologi",
+  description:
+    "Working as a Quality Assurance professional supporting ongoing software testing activities for a banking client, focusing on application functionality, business process validation, database accuracy, and user acceptance testing.",
+
+  details: [
+    "Executed predefined test scenarios covering normal, variation, and abnormal conditions to validate application functionality.",
+    "Performed manual functional testing to ensure application behavior aligns with specified requirements.",
+    "Conducted database testing and data validation using SQL Server and DBeaver to verify data accuracy and consistency.",
+    "Executed testing for banking-related business processes, including account opening workflows.",
+    "Identified, documented, and reported application defects with supporting test evidence.",
+    "Provided additional QA support during User Acceptance Testing (UAT) activities alongside other project teams.",
+    "Executed assigned UAT testing activities and presented testing results for the project under my responsibility.",
+    "Collaborated with developers and QA team members to communicate testing findings and support defect resolution."
+  ],
+
+  tags: [
+    "Manual Testing",
+    "Functional Testing",
+    "Test Execution",
+    "User Acceptance Testing (UAT)",
+    "Database Testing",
+    "SQL Server",
+    "DBeaver",
+    "Defect Reporting",
+    "Banking System"
+  ],
+},
+  
   {
-  period: "May 2025 — Present",
+  period: "May 2025 — Oct 2026",
   title: "Full Stack Engineer",
   company: "PT Indosoft Digital Enigma",
   description:
