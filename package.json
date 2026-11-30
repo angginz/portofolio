@@ -11,7 +11,7 @@
   },
   "dependencies": {
     "@iconify/vue": "^5.0.1",
-    "@nuxt/fonts": "^0.14.0",
+    "@nuxt/fonts": "^1.2.2",
     "@nuxtjs/tailwindcss": "^6.14.0",
     "nuxt": "^4.6.4",
     "vue": "^3.5.35",
