@@ -1,3 +1,4 @@
+
 <template>
   <aside
     class="flex flex-col justify-center py-16 lg:sticky lg:top-0 lg:h-screen"
@@ -7,11 +8,14 @@
         Anggi Nuraziz
       </h1>
 
-      <h2 class="mt-4 text-xl font-medium text-slate-200">Backend Developer</h2>
+      <h2 class="mt-4 text-xl font-medium text-slate-200">
+        Software Quality Assurance Engineer
+      </h2>
 
       <p class="mt-6 max-w-sm leading-relaxed text-slate-400">
-        Backend Developer focused on building scalable web applications, APIs,
-        and business solutions.
+        QA Engineer focused on software quality, manual testing,
+        API testing, and database validation, with a background
+        in backend development and business analysis.
       </p>
     </div>
 
@@ -131,6 +135,7 @@
       <a
         href="/resume.pdf"
         target="_blank"
+        rel="noopener noreferrer"
         class="inline-flex items-center font-medium text-emerald-400 transition-colors duration-300 hover:text-emerald-300"
       >
         View Resume
