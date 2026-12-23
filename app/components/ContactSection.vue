@@ -41,7 +41,7 @@
 
     <div class="mt-12">
       <a
-        href="mailto:anggi.nuraziz10@gmail.com"
+        href="mailto:angginz.work@gmail.com"
         class="inline-flex items-center rounded-md border border-emerald-400 px-6 py-3 text-emerald-400 transition hover:bg-emerald-400/10"
       >
         Say Hello
